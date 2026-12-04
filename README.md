@@ -23,6 +23,6 @@ The project enables stakeholders to track requested versus approved/disbursed lo
 ---
 
 ## Repository Contents
-- `Bank_Loan_Dashboard.xlsb` — Excel workbook containing the data model, analytics layer, and interactive dashboard.
+- `Bank_Loan_Dashboard.xlsx` — Excel workbook containing the data model, analytics layer, and interactive dashboard.
 - `dashboard_preview.png` — Snapshot of the completed Excel dashboard.
 - `README.md` — Project documentation and summary.
